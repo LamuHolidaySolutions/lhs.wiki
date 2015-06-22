@@ -1,0 +1,1 @@
+P.O Box 59 Lamu - Kenya E-Mail:info@lamuholidaysolutions.com, Phone: +254721447129
